@@ -1,0 +1,13 @@
+import random
+
+def generate_random_numbers(n):
+    numbers = []
+    for _ in range(n):
+        numbers.append(random.randint(1, 100))
+    return numbers
+
+random_numbers = generate_random_numbers(10)
+filtered_numbers = [num for num in random_numbers if num % 2 == 0]
+
+print("Random numbers:", random_numbers)
+print("Filtered numbers (even numbers only):", filtered_numbers)
